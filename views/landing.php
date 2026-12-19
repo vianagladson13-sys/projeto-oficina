@@ -259,10 +259,12 @@
                             data-bs-toggle="modal"
                             data-bs-target="#modalDiagnostico">
 
-                            <i class="bi bi-chat-dots"></i>
+                            <a href="index.php?page=manutencao" class="mf-btn-primary">
 
-                            INICIAR CONVERSA
+                                <i class="bi bi-chat-dots"></i>
+                                INICIAR CONVERSA
 
+                            </a>
                         </button>
 
                     </div>
@@ -361,260 +363,127 @@
      RODAPÉ DA LANDING PAGE
 ========================================== -->
 
-    <footer class="bg-dark text-white pt-4 pb-3">
+   
+<footer class="bg-dark text-white pt-4 pb-3">
 
-        <div class="container">
+    <div class="container-fluid px-4">
 
+        <!-- INFORMAÇÕES PRINCIPAIS -->
+        <div class="row g-2 align-items-start">
 
+            <!-- EMPRESA -->
+            <div class="col-lg-3 col-md-6">
 
+                <h6 class="fw-bold mb-2">
+                    <i class="bi bi-car-front-fill me-2"></i>
+                    Mecanica MF
+                </h6>
 
-
-
-
-            <!-- =========================================
-             INFORMAÇÕES PRINCIPAIS
-        ========================================== -->
-
-            <div class="row g-3">
-
-
-                <!-- EMPRESA -->
-                <div class="col-lg-3 col-md-6">
-
-                    <h6 class="fw-bold mb-2">
-
-                        <i class="bi bi-car-front-fill me-2"></i>
-
-                        Mecanica MF
-
-                    </h6>
-
-                    <p class="text-white-50 small mb-0">
-
-                        Serviços automotivos com qualidade,
-                        tecnologia e compromisso com nossos clientes.
-
-                    </p>
-
-                </div>
-
-
-                <!-- ENDEREÇO -->
-                <div class="col-lg-3 col-md-6">
-
-                    <h6 class="fw-bold mb-2">
-
-                        <i class="bi bi-geo-alt-fill me-2"></i>
-
-                        Endereço
-
-                    </h6>
-
-                    <p class="text-white-50 small mb-0">
-
-                        Av. das Acácias, 706<br>
-
-                        Colorado - Ibirité/MG<br>
-
-                        CEP: 32430-110
-
-                    </p>
-
-                </div>
-
-
-                <!-- CONTATO -->
-                <div class="col-lg-3 col-md-6">
-
-                    <h6 class="fw-bold mb-2">
-
-                        <i class="bi bi-telephone-fill me-2"></i>
-
-                        Contato
-
-                    </h6>
-
-
-                    <!-- TELEFONE -->
-
-                    <p class="text-white-50 small mb-1">
-
-                        <i class="bi bi-telephone me-2"></i>
-
-                        (31) 98453-4637
-
-                    </p>
-
-
-                    <!-- WHATSAPP -->
-
-                    <a href="https://wa.me/55319984534637?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20serviços."
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="text-white-50 text-decoration-none small">
-
-                        <i class="bi bi-whatsapp me-2"></i>
-
-                        WhatsApp
-
-                    </a>
-
-                </div>
-
-
-                <!-- HORÁRIO -->
-                <div class="col-lg-3 col-md-6">
-
-                    <h6 class="fw-bold mb-2">
-
-                        <i class="bi bi-clock-fill me-2"></i>
-
-                        Funcionamento
-
-                    </h6>
-
-                    <p class="text-white-50 small mb-1">
-
-                        Segunda a sexta: 08:00 às 18:00
-
-                    </p>
-
-                    <p class="text-white-50 small mb-0">
-
-                        Sábado: 08:00 às 12:00
-
-                    </p>
-
-                </div>
+                <p class="text-white-50 small mb-0">
+                    Serviços automotivos com qualidade,
+                    tecnologia e compromisso com nossos clientes.
+                </p>
 
             </div>
 
+            <!-- ENDEREÇO -->
+            <div class="col-lg-2 col-md-6">
 
-            <!-- =========================================
-             REDES + MINI MAPA
-        ========================================== -->
+                <h6 class="fw-bold mb-2">
+                    <i class="bi bi-geo-alt-fill me-2"></i>
+                    Endereço
+                </h6>
 
-            <div class="row align-items-center mt-3 pt-3 border-top border-secondary">
+                <p class="text-white-50 small mb-0">
+                    Av. das Acácias, 706<br>
+                    Colorado - Ibirité/MG<br>
+                    CEP: 32430-110
+                </p>
 
+            </div>
 
-                <!-- REDES SOCIAIS -->
+            <!-- CONTATO -->
+            <div class="col-lg-2 col-md-6">
 
-                <div class="col-lg-7 col-md-6">
+                <h6 class="fw-bold mb-2">
+                    <i class="bi bi-telephone-fill me-2"></i>
+                    Contato
+                </h6>
 
-                    <h6 class="fw-bold mb-2">
+                <p class="text-white-50 small mb-1">
+                    <i class="bi bi-telephone me-2"></i>
+                    (31) 98453-4637
+                </p>
 
-                        <i class="bi bi-share-fill me-2"></i>
+                <a href="https://wa.me/31984534637?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os."
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="text-white-50 text-decoration-none small">
 
-                        Siga nas redes sociais
+                    <i class="bi bi-whatsapp me-2"></i>
+                    WhatsApp
 
-                    </h6>
+                </a>
 
+            </div>
 
-                    <div class="d-flex flex-wrap gap-3">
+            <!-- FUNCIONAMENTO -->
+            <div class="col-lg-2 col-md-6">
 
+                <h6 class="fw-bold mb-2">
+                    <i class="bi bi-clock-fill me-2"></i>
+                    Funcionamento
+                </h6>
 
-                        <!-- INSTAGRAM -->
+                <p class="text-white-50 small mb-1">
+                    Segunda a sexta: 08h às 18h
+                </p>
 
-                        <a href="https://www.instagram.com/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="text-white-50 text-decoration-none small">
+                <p class="text-white-50 small mb-0">
+                    Sábado: 08h às 12h
+                </p>
 
-                            <i class="bi bi-instagram me-1"></i>
+            </div>
 
-                            Instagram
+            <!-- REDES SOCIAIS -->
+            <div class="col-lg-3 col-md-6">
 
-                        </a>
+                <h6 class="fw-bold mb-2">
+                    <i class="bi bi-share-fill me-2"></i>
+                    Siga nas redes sociais
+                </h6>
 
+                <div class="d-flex flex-wrap gap-3">
 
-                        <!-- FACEBOOK -->
+                    <a href="https://www.instagram.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="text-white-50 text-decoration-none small">
 
-                        <a href="https://www.facebook.com/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="text-white-50 text-decoration-none small">
+                        <i class="bi bi-instagram me-1"></i>
+                        Instagram
 
-                            <i class="bi bi-facebook me-1"></i>
+                    </a>
 
-                            Facebook
+                    <a href="https://www.facebook.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="text-white-50 text-decoration-none small">
 
-                        </a>
+                        <i class="bi bi-facebook me-1"></i>
+                        Facebook
 
+                    </a>
 
-                        <!-- YOUTUBE -->
+                    <a href="https://www.youtube.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="text-white-50 text-decoration-none small">
 
-                        <a href="https://www.youtube.com/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="text-white-50 text-decoration-none small">
+                        <i class="bi bi-youtube me-1"></i>
+                        YouTube
 
-                            <i class="bi bi-youtube me-1"></i>
-
-                            YouTube
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <!-- MINI MAPA -->
-
-                <div class="col-lg-5 col-md-6 mt-3 mt-md-0">
-
-                    <div class="d-flex align-items-center gap-3">
-
-
-                        <!-- MAPA -->
-
-                        <div style="width: 150px; height: 80px; flex-shrink: 0;">
-
-                            <iframe
-                                src="https://www.google.com/maps?q=Av.%20das%20Acácias,%20706%20-%20Colorado,%20Ibirité%20-%20MG,%2032430-110&output=embed"
-                                width="150"
-                                height="80"
-                                style="border:0; border-radius:8px;"
-                                allowfullscreen=""
-                                loading="lazy"
-                                referrerpolicy="no-referrer-when-downgrade">
-                            </iframe>
-
-                        </div>
-
-
-                        <!-- INFORMAÇÃO DO MAPA -->
-
-                        <div>
-
-                            <h6 class="fw-bold mb-1">
-
-                                <i class="bi bi-map-fill me-1"></i>
-
-                                Nossa localização
-
-                            </h6>
-
-                            <p class="text-white-50 small mb-0">
-
-                                Colorado - Ibirité/MG
-
-                            </p>
-
-                            <a
-                                href="https://www.google.com/maps/search/?api=1&query=Av.%20das%20Acácias,%20706%20-%20Colorado,%20Ibirité%20-%20MG,%2032430-110"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="text-white small text-decoration-none">
-
-                                Ver no Google Maps
-                                <i class="bi bi-arrow-up-right ms-1"></i>
-
-                            </a>
-
-                        </div>
-
-                    </div>
+                    </a>
 
                 </div>
 
@@ -622,7 +491,43 @@
 
         </div>
 
-    </footer>
+        <!-- LOCALIZAÇÃO -->
+        <div class="row align-items-center mt-3 pt-3 border-top border-secondary">
+
+            <div class="col-12">
+
+                <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
+
+                    <div class="d-flex align-items-center gap-2">
+
+                        <i class="bi bi-geo-alt-fill text-white"></i>
+
+                        <span class="text-white-50 small">
+                            Nossa localização: Colorado - Ibirité/MG
+                        </span>
+
+                    </div>
+
+                    <a href="https://www.google.com/maps/search/?api=1&query=Av.%20das%20Ac%C3%A1cias%2C%20706%20-%20Colorado%2C%20Ibirité%20-%20MG%2C%2032430-110"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="text-white text-decoration-none small">
+
+                        <i class="bi bi-map-fill me-1"></i>
+                        Ver no Google Maps
+                        <i class="bi bi-arrow-up-right ms-1"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
 
     <!-- Bootstrap JS -->
 

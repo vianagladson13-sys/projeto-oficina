@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -52,7 +51,7 @@
 
     <?php endif; ?>
 
-    
+
 
 
     <!-- =========================================
@@ -67,13 +66,11 @@
         if (array_key_exists($page, $paginasPublicas)) {
 
             require $paginasPublicas[$page];
-
         } else {
 
             // Demais páginas continuam sendo controladas
             // pelo arquivo routes.php.
             require __DIR__ . "/routes.php";
-
         }
 
         ?>
@@ -87,9 +84,9 @@
      ========================================= -->
     <?php if ($page !== "landing"): ?>
 
-    <?php
-    require __DIR__ . "/includes/footer.php";
-    ?>
+        <?php
+        require __DIR__ . "/includes/footer.php";
+        ?>
 
     <?php endif; ?>
 
@@ -104,7 +101,7 @@
     <script src="config/constants.js"></script>
 
     <!-- Funções auxiliares -->
-    <script src="js/helpers.js"></script>
+    <script src="/mvc/projeto_oficina/libs/js/helpers.js"></script>
 
 </body>
 
