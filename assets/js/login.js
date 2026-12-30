@@ -5,8 +5,39 @@ $(document).ready(function () {
 
     validarFormulario();
 
+    // Mostrar / ocultar senha
+    const campoSenha = document.getElementById('senha');
+    const botaoSenha = document.getElementById('mostrarSenha');
+
+    if (campoSenha && botaoSenha) {
+
+        const iconeSenha = botaoSenha.querySelector('i');
+
+        botaoSenha.addEventListener('click', function () {
+
+            // Alterna o tipo do campo
+            const mostrar = campoSenha.type === 'password';
+
+            campoSenha.type = mostrar ? 'text' : 'password';
+
+            // Alterna o ícone
+            iconeSenha.classList.toggle('bi-eye', !mostrar);
+            iconeSenha.classList.toggle('bi-eye-slash', mostrar);
+
+            // Atualiza acessibilidade
+            botaoSenha.setAttribute(
+                'aria-label',
+                mostrar ? 'Ocultar senha' : 'Mostrar senha'
+            );
+
+        });
+
+    }
+
 });
 
+
+// FUNÇÃO DE VALIDAÇÃO DO FORMULÁRIO
 
 function validarFormulario() {
 
@@ -83,8 +114,10 @@ function validarFormulario() {
             );
 
             if (mensagem) {
+
                 mensagem.className = "alert alert-info mt-3";
                 mensagem.textContent = "Verificando dados...";
+
             }
 
             /*

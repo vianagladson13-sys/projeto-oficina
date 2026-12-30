@@ -12,7 +12,7 @@
         </p>
 
         <p class="mf-footer-copy">
-            &copy; MW Automotiva. Todos os direitos reservados.
+            MF AUTOMOTIVA. Todos os direitos reservados.
         </p>
 
     </div>

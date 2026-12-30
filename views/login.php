@@ -59,7 +59,7 @@
                                 class="logo-contagem text-decoration-none">
 
                                 <span class="logo-contagem-text">
-                                    Centro automotivo
+                                    MF AUTOMOTIVA
                                 </span>
 
 
@@ -300,25 +300,7 @@
                          RODAPÉ
                     =========================================== -->
 
-                    <div class="text-center login-footer">
-
-                        <div class="footer-brand">
-
-                            <span>
-                                Mecanica
-                            </span>
-
-                            <strong>
-                                M F
-                            </strong>
-
-                        </div>
-
-                        <p>
-                            Tudo o que você precisa, em um só lugar.
-                        </p>
-
-                    </div>
+                    
 
 
                 </div>
